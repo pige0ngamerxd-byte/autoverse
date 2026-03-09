@@ -1,0 +1,329 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1">&lt;title&gt;AutoVerse – Find the Right Car&lt;/title&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">body{</p>
+<p class="p1">font-family: Arial, sans-serif;</p>
+<p class="p1">margin:0;</p>
+<p class="p1">background:#1e1e1e;</p>
+<p class="p1">color:white;</p>
+<p class="p1">line-height:1.6;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">header{</p>
+<p class="p1">background:#2b2b2b;</p>
+<p class="p1">padding:20px;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav{</p>
+<p class="p1">display:flex;</p>
+<p class="p1">justify-content:center;</p>
+<p class="p1">gap:20px;</p>
+<p class="p1">margin-top:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">nav a{</p>
+<p class="p1">color:#ddd;</p>
+<p class="p1">text-decoration:none;</p>
+<p class="p1">font-weight:bold;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero{</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">padding:80px 20px;</p>
+<p class="p1">background:linear-gradient(#2c2c2c,#1e1e1e);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.hero h1{</p>
+<p class="p1">font-size:40px;</p>
+<p class="p1">margin-bottom:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.btn{</p>
+<p class="p1">background:#ffb347;</p>
+<p class="p1">border:none;</p>
+<p class="p1">padding:12px 20px;</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">font-size:16px;</p>
+<p class="p1">cursor:pointer;</p>
+<p class="p1">border-radius:8px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.section{</p>
+<p class="p1">padding:60px 20px;</p>
+<p class="p1">max-width:1000px;</p>
+<p class="p1">margin:auto;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.quiz{</p>
+<p class="p1">background:#2a2a2a;</p>
+<p class="p1">padding:30px;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.quiz h3{</p>
+<p class="p1">margin-top:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.quiz select{</p>
+<p class="p1">width:100%;</p>
+<p class="p1">padding:10px;</p>
+<p class="p1">margin-top:10px;</p>
+<p class="p1">border-radius:5px;</p>
+<p class="p1">border:none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.results{</p>
+<p class="p1">margin-top:40px;</p>
+<p class="p1">display:flex;</p>
+<p class="p1">gap:20px;</p>
+<p class="p1">flex-wrap:wrap;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.card{</p>
+<p class="p1">flex:1;</p>
+<p class="p1">min-width:200px;</p>
+<p class="p1">padding:20px;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">background:#333;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.main{</p>
+<p class="p1">background:#3d2c00;</p>
+<p class="p1">box-shadow:0 0 20px gold;</p>
+<p class="p1">animation:shine 2s infinite alternate;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">@keyframes shine{</p>
+<p class="p1">from{box-shadow:0 0 10px gold;}</p>
+<p class="p1">to{box-shadow:0 0 25px gold;}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.second{</p>
+<p class="p1">background:#2f2f2f;</p>
+<p class="p1">opacity:0.8;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.third{</p>
+<p class="p1">background:#3a3a3a;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.grid{</p>
+<p class="p1">display:grid;</p>
+<p class="p1">grid-template-columns:repeat(auto-fit,minmax(200px,1fr));</p>
+<p class="p1">gap:20px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.grid div{</p>
+<p class="p1">background:#2a2a2a;</p>
+<p class="p1">padding:20px;</p>
+<p class="p1">border-radius:10px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">footer{</p>
+<p class="p1">background:#2b2b2b;</p>
+<p class="p1">padding:30px;</p>
+<p class="p1">text-align:center;</p>
+<p class="p1">margin-top:40px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1">&lt;h2&gt;🚗 AutoVerse&lt;/h2&gt;</p>
+<p class="p1">&lt;nav&gt;</p>
+<p class="p1">&lt;a href="#quiz"&gt;Car Finder&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#value"&gt;Value Cars&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#types"&gt;Car Types&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#gallery"&gt;Gallery&lt;/a&gt;</p>
+<p class="p1">&lt;a href="#contact"&gt;Contact&lt;/a&gt;</p>
+<p class="p1">&lt;/nav&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="hero"&gt;</p>
+<p class="p1">&lt;h1&gt;Find the Right Car For Your Life&lt;/h1&gt;</p>
+<p class="p1">&lt;p&gt;Answer a few simple questions and AutoVerse will recommend the best car for you.&lt;/p&gt;</p>
+<p class="p1">&lt;a href="#quiz"&gt;&lt;button class="btn"&gt;Start Car Finder&lt;/button&gt;&lt;/a&gt;</p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section quiz" id="quiz"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h2&gt;Car Finder Quiz&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Budget&lt;/h3&gt;</p>
+<p class="p1">&lt;select id="budget"&gt;</p>
+<p class="p1">&lt;option value="low"&gt;Under ₹10L&lt;/option&gt;</p>
+<p class="p1">&lt;option value="mid"&gt;₹10L – ₹20L&lt;/option&gt;</p>
+<p class="p1">&lt;option value="high"&gt;₹20L+&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Usage&lt;/h3&gt;</p>
+<p class="p1">&lt;select id="usage"&gt;</p>
+<p class="p1">&lt;option value="city"&gt;City Driving&lt;/option&gt;</p>
+<p class="p1">&lt;option value="family"&gt;Family Trips&lt;/option&gt;</p>
+<p class="p1">&lt;option value="highway"&gt;Highway Driving&lt;/option&gt;</p>
+<p class="p1">&lt;option value="adventure"&gt;Adventure&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;h3&gt;Priority&lt;/h3&gt;</p>
+<p class="p1">&lt;select id="priority"&gt;</p>
+<p class="p1">&lt;option value="economy"&gt;Fuel Efficiency&lt;/option&gt;</p>
+<p class="p1">&lt;option value="comfort"&gt;Comfort&lt;/option&gt;</p>
+<p class="p1">&lt;option value="performance"&gt;Performance&lt;/option&gt;</p>
+<p class="p1">&lt;option value="eco"&gt;Eco Friendly&lt;/option&gt;</p>
+<p class="p1">&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;&lt;br&gt;</p>
+<p class="p1">&lt;button class="btn" onclick="recommend()"&gt;Get Recommendation&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="results" id="results"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" id="value"&gt;</p>
+<p class="p1">&lt;h2&gt;Best Value Cars in India&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="grid"&gt;</p>
+<p class="p1">&lt;div&gt;Maruti Suzuki Swift&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;Tata Punch&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;Hyundai Creta&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;Skoda Slavia&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;Toyota Fortuner&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;BMW 3 Series&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" id="types"&gt;</p>
+<p class="p1">&lt;h2&gt;Car Types Explained&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="grid"&gt;</p>
+<p class="p1">&lt;div&gt;&lt;b&gt;Hatchbacks&lt;/b&gt;&lt;br&gt;Best for city driving and affordability.&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;&lt;b&gt;Sedans&lt;/b&gt;&lt;br&gt;Comfortable and great for long drives.&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;&lt;b&gt;SUVs&lt;/b&gt;&lt;br&gt;Perfect for families and rough roads.&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;&lt;b&gt;Electric Cars&lt;/b&gt;&lt;br&gt;Eco friendly and modern technology.&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;&lt;b&gt;Luxury Cars&lt;/b&gt;&lt;br&gt;Premium comfort and features.&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;&lt;b&gt;Sports Cars&lt;/b&gt;&lt;br&gt;Built for performance enthusiasts.&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" id="gallery"&gt;</p>
+<p class="p1">&lt;h2&gt;Car Gallery&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="grid"&gt;</p>
+<p class="p1">&lt;div&gt;🚗 Hatchback&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;🚙 SUV&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;🏎 Sports&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;🚘 Sedan&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;⚡ Electric&lt;/div&gt;</p>
+<p class="p1">&lt;div&gt;💎 Luxury&lt;/div&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;section class="section" id="contact"&gt;</p>
+<p class="p1">&lt;h2&gt;Contact&lt;/h2&gt;</p>
+<p class="p1">&lt;p&gt;Have a favorite car or suggestion? Let us know.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;input placeholder="Name" style="width:100%;padding:10px;margin-bottom:10px"&gt;</p>
+<p class="p1">&lt;input placeholder="Email" style="width:100%;padding:10px;margin-bottom:10px"&gt;</p>
+<p class="p1">&lt;textarea placeholder="Message" style="width:100%;padding:10px"&gt;&lt;/textarea&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;br&gt;&lt;br&gt;</p>
+<p class="p1">&lt;button class="btn"&gt;Send&lt;/button&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;footer&gt;</p>
+<p class="p1">&lt;p&gt;AutoVerse – Helping drivers choose the right car.&lt;/p&gt;</p>
+<p class="p1">&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">function recommend(){</p>
+<p class="p2"><br></p>
+<p class="p1">let budget=document.getElementById("budget").value;</p>
+<p class="p1">let usage=document.getElementById("usage").value;</p>
+<p class="p1">let priority=document.getElementById("priority").value;</p>
+<p class="p2"><br></p>
+<p class="p1">let main,second,third;</p>
+<p class="p2"><br></p>
+<p class="p1">if(usage==="city"){</p>
+<p class="p1">main="Maruti Suzuki Swift";</p>
+<p class="p1">second="Hyundai i20";</p>
+<p class="p1">third="Tata Altroz";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">else if(usage==="family"){</p>
+<p class="p1">main="Tata Safari";</p>
+<p class="p1">second="Mahindra Scorpio-N";</p>
+<p class="p1">third="Toyota Fortuner";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">else if(usage==="highway"){</p>
+<p class="p1">main="Honda City";</p>
+<p class="p1">second="Skoda Slavia";</p>
+<p class="p1">third="Hyundai Verna";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">else if(usage==="adventure"){</p>
+<p class="p1">main="Mahindra Thar";</p>
+<p class="p1">second="Toyota Fortuner";</p>
+<p class="p1">third="Force Gurkha";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">if(priority==="eco"){</p>
+<p class="p1">main="Tata Nexon EV";</p>
+<p class="p1">second="MG ZS EV";</p>
+<p class="p1">third="Hyundai Ioniq 5";</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">document.getElementById("results").innerHTML=</p>
+<p class="p2"><br></p>
+<p class="p1">`&lt;div class="card main"&gt;</p>
+<p class="p1">&lt;h3&gt;Best Match&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;${main}&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card second"&gt;</p>
+<p class="p1">&lt;h3&gt;Alternative&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;${second}&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="card third"&gt;</p>
+<p class="p1">&lt;h3&gt;Also Consider&lt;/h3&gt;</p>
+<p class="p1">&lt;p&gt;${third}&lt;/p&gt;</p>
+<p class="p1">&lt;/div&gt;`;</p>
+<p class="p2"><br></p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
